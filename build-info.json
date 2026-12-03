@@ -7,7 +7,7 @@
     },
     "caddy_l4": {
       "repository": "mholt/caddy-l4",
-      "commit": "ab22be7478d88b220f6f0e188ae472f6fde05904"
+      "commit": "43be9fd9ad2d5f617b88b37cd2d3c0b58f9e7900"
     },
     "cloudflare": {
       "repository": "caddy-dns/cloudflare",
@@ -15,12 +15,12 @@
     }
   },
   "image": "ghcr.io/lizhian/caddy-lizhian",
-  "digest": "sha256:814a7625e9b512dfcd1326f9d6011c0cae4f5b42632c78e4011fd0f2500b3861",
+  "digest": "sha256:91772c2468857da4f435dc1cf441de15fabd89b21cf2c6be89acef8d2d5868ba",
   "platforms": [
     "linux/amd64",
     "linux/arm64"
   ],
-  "built_at": "2026-11-06T00:25:31+00:00",
-  "source_commit": "4246d88cab9a51abfe8ff246ab3a00ed63057a5c",
-  "workflow_run": "https://github.com/lizhian/caddy-lizhian/actions/runs/42136307973"
+  "built_at": "2026-12-03T07:22:57+00:00",
+  "source_commit": "6c9245af8029cb81567d534dd45b5715472e0bbc",
+  "workflow_run": "https://github.com/lizhian/caddy-lizhian/actions/runs/47057019570"
 }
